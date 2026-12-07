@@ -1,10 +1,135 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="de">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/theme-toggle.js" defer></script>
+    <title>The Book of Doors | Meine Welt der Bücher</title>
 </head>
 <body>
+<!-- ===== Kopfzeile: Logo, Navigation, Hell/Dunkel-Umschalter ===== -->
+<header class="site-header">
+    <a class="logo" href="index.html">
+        <img class="logo-light" src="img/logo_light_mode.png" alt="Logo von Meine Welt der Bücher">
+        <img class="logo-dark" src="img/logo_dark_mode.png" alt="">
+    </a>
+    <!-- Hauptnavigation; aria-current="page" markiert die aktuelle Seite (wird fett) -->
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html">
+                    Start
+                </a>
+            </li>
+            <li>
+                <a href="ueber-mich.html">
+                    Über mich
+                </a>
+            </li>
+            <li>
+                <a href="kontakt-und-impressum.html">
+                    Kontakt &amp; Impressum
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <button class="theme" id="toggle-theme" type="button">
+        &#9680; Hell / Dunkel
+    </button>
+</header>
+<main>
+    <section class="wrap tight">
+        <a class="back" href="alle-buecher.html">
+            &larr; Zurück zu allen Büchern
+        </a>
+    </section>
+    <!-- Über das Buch: Cover links, Infos und Beschreibung rechts -->
+    <section class="wrap" aria-labelledby="h-buch">
+        <div class="split">
+            <img class="cover" src="img/the_book_of_doors.jpg" alt="Cover von The Book of Doors">
+            <div>
+                <p class="lbl">
+                    Fantasy
+                </p>
+                <h1 class="buchtitel" id="h-buch">
+                    The Book of Doors
+                </h1>
+                <p>
+                    Gareth Brown
+                </p>
+                <h2>
+                    Über das Buch
+                </h2>
+                <p>
+                    Cassie arbeitet in einer kleinen Buchhandlung in New York, als ihr ein Stammkunde ein geheimnisvolles Buch hinterlässt. Es verwandelt jede Tür in einen Zugang zu einem beliebigen Ort der Welt. Doch es ist nicht das einzige magische Buch, und andere wollen es unbedingt haben. Ein Abenteuer voller Magie und Liebe zu Büchern.
+                </p>
+            </div>
+        </div>
+    </section>
+    <!-- Meine Leseeindrücke: Rating links, Beschrieb rechts -->
+    <section class="wrap alt" aria-labelledby="h-eindruck">
+        <div class="eindruck">
 
+            <!-- Linke Spalte: Rating -->
+            <div>
+                <h2 id="h-eindruck">
+                    Mein Rating
+                </h2>
+                <p class="stars">
+                    ★ ★ ★ ★ ☆
+                </p>
+                <p class="score">
+                    4 / 5
+                </p>
+            </div>
+
+            <!-- Rechte Spalte: Beschrieb -->
+            <div>
+                <h2>
+                    Mein Beschrieb
+                </h2>
+                <p class="lead">
+                    Eine Buchhändlerin bekommt ein Buch, das jede Tür in ein Tor zu einem beliebigen Ort verwandelt, und plötzlich ist nichts mehr gewöhnlich. Magie, Gefahr und eine Prise Romantik.
+                </p>
+                <p>
+                    Berührt haben mich die Beziehung zwischen Cassie und Drummond und die Freundschaften, besonders die zwischen Izzy und Cassie sowie Izzy und Lund. Der Schreibstil ist packend, manchmal etwas technisch, aber immer nachvollziehbar. Ein Tipp für alle, die bei Fantasy nur an «Herr der Ringe» oder «Harry Potter» denken und damit nichts anfangen können: Dieses Buch könnte euch überraschen.
+                </p>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- ===== Fusszeile: Logo, Navigation, Copyright ===== -->
+<footer class="site-footer">
+    <a class="logo" href="index.html">
+        <img class="logo-light" src="img/logo_light_mode.png" alt="Logo von Meiner Welt der Bücher">
+        <img class="logo-dark" src="img/logo_dark_mode.png" alt="">
+    </a>
+    <!-- Zweite Navigation, damit man am Seitenende nicht hochscrollen muss -->
+    <nav>
+        <ul>
+            <li>
+                <a href="index.html">
+                    Start
+                </a>
+            </li>
+            <li>
+                <a href="ueber-mich.html">
+                    Über mich
+                </a>
+            </li>
+            <li>
+                <a href="kontakt-und-impressum.html">
+                    Kontakt &amp; Impressum
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <p>
+        &copy; 2026 Salome
+    </p>
+</footer>
 </body>
 </html>

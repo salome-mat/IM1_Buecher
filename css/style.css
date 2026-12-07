@@ -658,6 +658,23 @@ body[data-theme=dark] .site-footer .logo-dark {
     text-decoration: underline;
 }
 
+/*Weniger Abstand zwischen Buchtitel und Autor:in */
+.buchtitel {
+    margin-bottom: 0;
+}
+
+.buchtitel + p {
+    margin-top: 0;
+}
+
+/* Rating und Beschrieb nebeneinander: links schmal, rechts breiter */
+.eindruck {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 3rem;
+    align-items: start;
+}
+
 /* Sterne-Bewertung in Primary */
 .stars {
     font-size: 2rem;
@@ -809,6 +826,12 @@ textarea {
         grid-column: 2;
         grid-row: 2;
         align-self: start;
+    }
+
+    /* Rating und Beschrieb wieder untereinander */
+    .eindruck {
+        grid-template-columns: 1fr;
+        gap: 1rem;
     }
 
     /* Kopf- und Fusszeile: alles untereinander und zentriert
